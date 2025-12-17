@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Biryani Website</title>
+    <!-- Linking Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+    <!-- Linking Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header / Navbar -->
+    <header>
+      <nav class="navbar">
+        <a href="#" class="nav-logo">
+          <h2 class="logo-text">🥘ANS^2 Biryani Point🍗</h2>
+        </a>
+
+        <ul class="nav-menu">
+          <button id="menu-close-button" class="fas fa-times"></button>
+
+          <li class="nav-item">
+            <a href="#" class="nav-link">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="#about" class="nav-link">About</a>
+          </li>
+          <li class="nav-item">
+            <a href="#menu" class="nav-link">Menu</a>
+          </li>
+          <li class="nav-item">
+            <a href="#order" class="nav-link">Order</a>
+          </li>
+          <li class="nav-item">
+            <a href="#team" class="nav-link">Team</a>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link">Contact</a>
+          </li>
+        </ul>
+
+        <button id="menu-open-button" class="fas fa-bars"></button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero section -->
+      <section class="hero-section">
+        <div class="section-content">
+          <div class="hero-details">
+            <h2 class="title">Royal Biryani</h2>
+            <h3 class="subtitle">Make your special day great with our special Biryani!</h3>
+            <p class="description">Welcome to our Restuarent, where every meal tells a story and every Dinner sparks joy.</p>
+
+            <div class="buttons">
+              <a href="#order" class="button order-now">Order Now</a>
+              <a href="#contact" class="button contact-us">Contact Us</a>
+            </div>
+          </div>
+          <div class="hero-image-wrapper">
+            <img src="images\restaurent\bg.image.jpg" alt="Biryani" class="hero-image" />
+          </div>
+        </div>
+      </section>
+
+      <!-- About section -->
+      <section class="about-section" id="about">
+        <div class="section-content">
+          <div class="about-image-wrapper">
+            <img src="images\restaurent\logo4.jpeg" alt="About" class="about-image" />
+          </div>
+          <div class="about-details">
+            <h2 class="section-title">About Us</h2>
+            <p>
+              <strong>ANS^2Biryani point was Founded in 2025,</strong> by passionate food lovers with  deep love for biryani.
+            </p>
+            <p class="text"> Biryani point is a destination for true Biryani Lovers.We serve delicious non-veg biryanis prepared with fresh ingredients,premium basmathi rice,and spiccs.our goal is to deliver a quality food,great taste and complete satisfaction in every order..</p>
+            <div class="social-link-list">
+              <a href="#" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+              <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" class="social-link"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu section -->
+      <section class="menu-section" id="menu">
+        <h2 class="section-title">Our Menu</h2>
+        <div class="section-content">
+          <ul class="menu-list">
+            <li class="menu-item">
+              <img src="images\restaurent\cb.jpeg" alt="chicken biryani" class="menu-image" />
+              <div class="menu-details">
+                <h3 class="name">chicken Biryani</h3>
+                <p class="price">$120</p>
+                <button class="add-cart-btn" onclick="addToCart('chicken biryani',120)">
+                  Add to cart
+                </button>
+              </div>
+            </li>
+            <li class="menu-item">
+              <img src="images\restaurent\fb.jpeg" alt="Fish Biryani" class="menu-image" />
+              <div class="menu-details">
+                <h3 class="name">Fish Biryani</h3>
+                <p class="price">$150</p>
+                <button class="add-cart-btn" onclick="addToCart('Fish Biryani',150)">
+                  Add to cart
+                </button>
+              </div>
+            </li>
+            <li class="menu-item">
+              <img src="images\restaurent\mb.jpeg" alt="Mutton Biryani" class="menu-image" />
+              <div class="menu-details">
+                <h3 class="name">Mutton Biryani</h3>
+                <p class="price">$130</p>
+                <button class="add-cart-btn" onclick="addToCart('Mutton Biryani',130)">
+                  Add to cart
+                </button>
+              </div>
+            </li>
+            <li class="menu-item">
+              <img src="images\restaurent\prawnb.jpeg" alt="Prawn Biryani" class="menu-image" />
+              <div class="menu-details">
+                <h3 class="name">Prawn Biryani</h3>
+                <p class="price">$160</p>
+                <button class="add-cart-btn" onclick="addToCart('Prawn Biryani',160)">
+                  Add to cart
+                </button>
+              </div>
+            </li>
+            <li class="menu-item">
+              <img src="images\restaurent\vb.jpeg" alt="Veg Biryani" class="menu-image" />
+              <div class="menu-details">
+                <h3 class="name">Veg Biryani</h3>
+                <p class="price">$100</p>
+                <button class="add-cart-btn" onclick="addToCart('Veg Biryani',100)">
+                  Add to cart
+                </button>
+              </div>
+            </li>
+            <li class="menu-item">
+              <img src="images\restaurent\chicken 65.jpeg" alt="Chicken 65" class="menu-image" />
+              <div class="menu-details">
+                <h3 class="name">Chicken 65</h3>
+                <p class="price">$110</p>
+                <button class="add-cart-btn" onclick="addToCart('Chicken 65',110)">
+                  Add to cart
+                </button>
+              </div>
+            </li>
+            </li>
+            <li class="menu-item">
+              <img src="images\restaurent\kb.jpeg" alt="Kaju Panner Biryani" class="menu-image" />
+              <div class="menu-details">
+                <h3 class="name">Kaju Panner Biryani</h3>
+                <p class="price">$150</p>
+                <button class="add-cart-btn" onclick="addToCart('Kaju Panner Biryani',150)">
+                  Add to cart
+                </button>
+              </div>
+            </li>
+            </li>
+            <li class="menu-item">
+              <img src="images\restaurent\chicken tikka.jpeg" alt="Chicken Tikka" class="menu-image" />
+              <div class="menu-details">
+                <h3 class="name">Chicken Tikka</h3>
+                <p class="price">$115</p>
+                <button class="add-cart-btn" onclick="addToCart('Chicken Tikka',115)">
+                  Add to cart
+                </button>
+              </div>
+            </li>
+            </li>
+            <li class="menu-item">
+              <img src="images\restaurent\fish fry.jpeg" alt="Fish Fry" class="menu-image" />
+              <div class="menu-details">
+                <h3 class="name">Fish Fry</h3>
+                <p class="price">$120</p>
+                <button class="add-cart-btn" onclick="addToCart('Fish Fry',120)">
+                  Add to cart
+                </button>
+              </div>
+            </li>
+            </li>
+            <li class="menu-item">
+              <img src="images\restaurent\prawn fry.jpeg" alt="Prawn's Fry" class="menu-image" />
+              <div class="menu-details">
+                <h3 class="name">Prawn's Fry</h3>
+                <p class="price">$140</p>
+                <button class="add-cart-btn" onclick="addToCart('Prawns Fry',140)">
+                  Add to cart
+                </button>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Order / Cart section -->
+<section class="order-section" id="order">
+  <h2 class="section-title">Order Now</h2>
+
+  <div class="section-content order-container">
+    <!-- Items -->
+    <div class="order-items">
+      <div class="order-item">
+        <h3>Chicken biryani</h3>
+        <p>$120</p>
+        <button class="add-cart-btn" onclick="addToCart('Chicken biryani',120)">Add to Cart</button>
+      </div>
+
+      <div class="order-item">
+        <h3>Fish biryani</h3>
+        <p>$150</p>
+        <button class="add-cart-btn" onclick="addToCart('Fish biryani',150)">Add to Cart</button>
+      </div>
+
+      <div class="order-item">
+        <h3>Mutton biryani</h3>
+        <p>$130</p>
+        <button class="add-cart-btn" onclick="addToCart('Mutton biryani',130)">Add to Cart</button>
+      </div>
+    <div class="order-item">
+        <h3>Prawn biryani</h3>
+        <p>$160</p>
+        <button class="add-cart-btn" onclick="addToCart('Prawn biryani',160)">Add to Cart</button>
+      </div>
+    <div class="order-item">
+        <h3>Veg biryani</h3>
+        <p>$100</p>
+        <button class="add-cart-btn" onclick="addToCart('Veg biryani',100)">Add to Cart</button>
+      </div>
+    <div class="order-item">
+        <h3>Chicken 65</h3>
+        <p>$110</p>
+        <button class="add-cart-btn" onclick="addToCart('Chicken 65',110)">Add to Cart</button>
+      </div>
+    <div class="order-item">
+        <h3>Kaju panner biryani</h3>
+        <p>$150</p>
+        <button class="add-cart-btn" onclick="addToCart('Kaju panner biryani',150)">Add to Cart</button>
+      </div>
+    <div class="order-item">
+        <h3>Chicken tikka</h3>
+        <p>$115</p>
+        <button class="add-cart-btn" onclick="addToCart('Chicken tikka',115)">Add to Cart</button>
+      </div>
+    <div class="order-item">
+        <h3>Fish fry</h3>
+        <p>$120</p>
+        <button class="add-cart-btn" onclick="addToCart('Fish fry',120)">Add to Cart</button>
+      </div>
+    <div class="order-item">
+        <h3>Prawns fry</h3>
+        <p>$150</p>
+        <button class="add-cart-btn" onclick="addToCart('prawns fry',150)">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- Cart -->
+    <div class="cart-box">
+      <h3>Your Cart</h3>
+      <ul id="cart-items"></ul>
+      <h4>Total: $<span id="total-price">0</span></h4>
+      <button id="placeOrderBtn"type="button">Place Order</button>
+    </div>
+  </div>
+</section>
+
+      <!-- Team section -->
+<section class="team-section" id="team">
+  <h2 class="section-title">Our Team</h2>
+
+  <div class="section-content team-container">
+    <div class="team-member">
+      <img src="images\restaurent\guru.png" alt="Team Member">
+      <h3>Guru Teja</h3>
+      <p>Founder of ANS^2Biryani point</p>
+    </div>
+
+    <div class="team-member">
+      <img src="images\bhanu.png" alt="Team Member">
+      <h3>Bhanu Prakash</h3>
+      <p>Resturent Manager</p>
+    </div>
+
+    <div class="team-member">
+      <img src="images\suddu.png" alt="Team Member">
+      <h3>Gayatri&sudarshan</h3>
+      <p>Assistent Manager's</p>
+    </div>
+  </div>
+</section>
+
+      <!-- Contact section -->
+      <section class="contact-section" id="contact">
+        <h2 class="section-title">Contact Us</h2>
+        <div class="section-content">
+          <ul class="contact-info-list">
+            <li class="contact-info">
+              <i class="fa-solid fa-location-crosshairs"></i>
+              <p>Near RTc Bus stop,opp Railway station Road,Ahmedabad</p>
+            </li>
+            <li class="contact-info">
+              <i class="fa-regular fa-envelope"></i>
+              <p>info@ANS^2BiryaniPointwebsite.com</p>
+            </li>
+            <li class="contact-info">
+              <i class="fa-solid fa-phone"></i>
+              <p>(91) 7569551107</p>
+            </li>
+            <li class="contact-info">
+              <i class="fa-regular fa-clock"></i>
+              <p>Monday - Friday: 11:00 AM - 10:00 PM</p>
+            </li>
+            <li class="contact-info">
+              <i class="fa-regular fa-clock"></i>
+              <p>Saturday - Sunday: 10:00 AM - 11:00 PM</p>
+            </li>
+            <li class="contact-info">
+              <i class="fa-regular fa-clock"></i>
+              <p>Thursday: Closed</p>
+            </li>
+            <li class="contact-info">
+              <i class="fa-solid fa-globe"></i>
+              <p>www.ANS^2BiryaniPointweb.com</p>
+            </li>
+          </ul>
+
+          <form action="#" class="contact-form">
+            <input type="text" placeholder="Your name" class="form-input" required />
+            <input type="email" placeholder="Your email" class="form-input" required />
+            <textarea placeholder="Your message" class="form-input" required></textarea>
+            <button type="submit" class="button submit-button">Submit</button>
+          </form>
+        </div>
+      </section>
+
+      <!-- Footer section -->
+      <footer class="footer-section">
+        <div class="section-content">
+          <p class="copyright-text">© 2025 ANS^2BiryaniPoint. All Rights Reserved.</p>
+
+          <div class="social-link-list">
+            <a href="#" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-link"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+
+          <p class="policy-text">
+            <a href="#" class="policy-link">Privacy policy</a>
+            <span class="separator">•</span>
+            <a href="#" class="policy-link">Your data is safe and used only for service purposes.</a>
+          </p>
+        </div>
+      </footer>
+    </main>
+
+    <!-- Linking Swiper script -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Linking custom script -->
+    <script src="script.js"></script>
+    <!-- EmailJS -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<script>
+  (function () {
+    emailjs.init("PVEqd7_ughC6BcqIx"); 
+  })();
+</script>
+  </body>
+</html>
